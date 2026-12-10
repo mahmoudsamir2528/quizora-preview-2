@@ -1,11 +1,11 @@
 {
-    "name": "quizora",
-    "short_name": "quizora",
+    "name": "كويزورا",
+    "short_name": "كويزورا",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#F5EFE4",
+    "theme_color": "#123F35",
+    "description": "كويزورا: أسئلة ثقافية بالعربي، مع شرح لكل إجابة.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
@@ -31,5 +31,6 @@
             "type": "image/png",
             "purpose": "maskable"
         }
-    ]
+    ],
+    "lang": "ar"
 }
