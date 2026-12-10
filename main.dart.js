@@ -31242,10 +31242,10 @@ return A.h(A.aYU(o),$async$G9)
 case 3:p=t.z
 n=A
 s=4
-return A.h(o.zY("settings",p),$async$G9)
+return A.h(o.zY("preview_settings",p),$async$G9)
 case 4:m=b
 s=5
-return A.h(o.zY("progress",p),$async$G9)
+return A.h(o.zY("preview_progress",p),$async$G9)
 case 5:q=new n.G8(m,b)
 s=1
 break
